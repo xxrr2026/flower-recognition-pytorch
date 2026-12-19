@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Deep learning: datasets, weights, exported models and run artifacts (too large for Git)
+flower_data/
+data/
+datasets/
+outputs/
+checkpoints/
+runs/
+logs/
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+*.pb
+
+# System / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
