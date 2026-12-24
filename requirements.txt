@@ -1,0 +1,35 @@
+# Python 3.10+ 推荐
+# 注意：torch / torchvision 若需 CUDA 版本，请按官方命令安装：
+# https://pytorch.org/get-started/locally/
+
+torch>=2.0
+torchvision>=0.15
+
+# 数据处理 / 科学计算
+numpy
+pandas
+scipy            # Flowers102 读取 .mat 标签文件需要
+
+# 训练 / 评估
+scikit-learn
+
+# 可视化
+matplotlib
+seaborn
+
+# 图像
+pillow
+
+# 进度条
+tqdm
+
+# ---- 可选：ONNX 导出 ----
+onnx
+onnxruntime
+
+# ---- 可选：FastAPI 推理服务 ----
+fastapi
+uvicorn[standard]
+python-multipart
+nest_asyncio
+requests

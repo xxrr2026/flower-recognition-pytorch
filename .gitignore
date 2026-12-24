@@ -1,0 +1,25 @@
+# ---- 数据集（首次运行由 torchvision 自动下载）----
+flower_data/
+
+# ---- 运行产物 ----
+# 保留 figures（训练曲线、混淆矩阵），忽略权重、ONNX、生成的 app.py 等大文件/生成物
+outputs/*
+!outputs/figures/
+
+# ---- Python 缓存 ----
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# ---- 备份 / 临时文件 ----
+*.bak
+*.bak2
+~$*
+*.tmp
+
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
