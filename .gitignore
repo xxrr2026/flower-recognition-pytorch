@@ -1,10 +1,8 @@
 # ---- 数据集（首次运行由 torchvision 自动下载）----
 flower_data/
 
-# ---- 运行产物 ----
-# 保留 figures（训练曲线、混淆矩阵），忽略权重、ONNX、生成的 app.py 等大文件/生成物
-outputs/*
-!outputs/figures/
+# ---- 运行产物（模型权重、ONNX 等大文件，不提交）----
+outputs/
 
 # ---- Python 缓存 ----
 __pycache__/

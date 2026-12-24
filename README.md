@@ -60,11 +60,11 @@
 
 **训练曲线**：
 
-![训练曲线](outputs/figures/training_curves.png)
+![训练曲线](training_curves.png)
 
 **Top-20 高频类别混淆矩阵**：
 
-![混淆矩阵](outputs/figures/confusion_matrix_top20.png)
+![混淆矩阵](confusion_matrix_top20.png)
 
 ## 运行方式
 
@@ -100,10 +100,10 @@ uvicorn app:app --reload
 ├── app.py                # FastAPI 推理服务
 ├── requirements.txt      # 依赖清单
 ├── README.md
-├── outputs/
-│   ├── figures/          # 训练曲线、混淆矩阵（已提交）
-│   └── checkpoints/      # 模型权重（未提交，运行后生成）
-└── flower_data/          # 数据集（未提交，运行时自动下载）
+├── training_curves.png          # 训练曲线
+└── confusion_matrix_top20.png   # 混淆矩阵（Top-20 高频类别）
+
+> 数据集 `flower_data/` 与模型权重 `outputs/checkpoints/` 不提交，运行 Notebook 后本地生成。
 ```
 
 ## 局限性与改进方向
